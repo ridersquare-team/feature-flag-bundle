@@ -15,14 +15,7 @@ composer config repositories.feature-flag vcs https://github.com/votre-org/featu
 composer require ridersquare/feature-flag-bundle
 ```
 
-### 2. En développement local (dossier voisin du projet)
-
-```bash
-composer config repositories.feature-flag path ../feature-flag-bundle
-composer require ridersquare/feature-flag-bundle:@dev
-```
-
-### 3. Activer le bundle
+### 2. Activer le bundle
 
 Si Flex n'enregistre pas le bundle automatiquement :
 
