@@ -1,0 +1,36 @@
+{
+    "name": "ridersquare/feature-flag-bundle",
+    "description": "Feature flags pour Symfony : flags déclarés en classes, scopes, commandes console, Twig et attribut #[RequiresFeature].",
+    "type": "symfony-bundle",
+    "license": "MIT",
+    "keywords": ["symfony", "bundle", "feature-flag", "feature-toggle"],
+    "require": {
+        "php": ">=8.2",
+        "symfony/config": "^7.3 || ^8.0",
+        "symfony/console": "^7.3 || ^8.0",
+        "symfony/dependency-injection": "^7.3 || ^8.0",
+        "symfony/event-dispatcher": "^7.3 || ^8.0",
+        "symfony/filesystem": "^7.3 || ^8.0",
+        "symfony/http-kernel": "^7.3 || ^8.0",
+        "symfony/service-contracts": "^3.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0 || ^12.0"
+    },
+    "suggest": {
+        "symfony/twig-bundle": "Pour utiliser la fonction Twig feature_enabled()"
+    },
+    "autoload": {
+        "psr-4": {
+            "RiderSquare\\FeatureFlagBundle\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "RiderSquare\\FeatureFlagBundle\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}
